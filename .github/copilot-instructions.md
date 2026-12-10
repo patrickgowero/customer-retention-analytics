@@ -29,8 +29,8 @@ Avoid SELECT *.
 Use aliases for joins.
 Include comments for all database objects.
 Business Rules
-Customers with tenure greater than 2 years qualify for a loyalty discount.
-Loyalty discount percentage is 15%.
+Customers with tenure greater than 5 years qualify for a loyalty discount.
+Loyalty discount percentage is 25%.
 Policy status values are:
 Active
 Lapsed

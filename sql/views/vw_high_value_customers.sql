@@ -1,0 +1,1 @@
+-- Create a view that identifies active customers with a monthly premium greater than 1000 and calculates retention risk

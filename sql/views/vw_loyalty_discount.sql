@@ -1,0 +1,1 @@
+-- Create a view that identifies customers eligible for loyalty discount
